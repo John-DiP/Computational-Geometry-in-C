@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Tri/Tri.vcxproj" Id="8d1b6bc4-ebb7-47d8-9429-a246a6e40f50" />
+</Solution>

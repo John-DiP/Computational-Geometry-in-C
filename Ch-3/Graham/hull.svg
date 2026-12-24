@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="280" viewBox="-1 -11 8 14">
+<rect x="-1" y="-11" width="8" height="14" fill="white"/>
+<g transform="scale(1,-1)">
+<circle cx="3" cy="-2" r="0.2"/>
+<circle cx="6" cy="0" r="0.2"/>
+<circle cx="4" cy="0" r="0.2"/>
+<circle cx="5" cy="10" r="0.2"/>
+<circle cx="3" cy="10" r="0.2"/>
+<circle cx="1" cy="10" r="0.2"/>
+<circle cx="2" cy="0" r="0.2"/>
+<circle cx="0" cy="0" r="0.2"/>
+<polygon fill="none" stroke="red" stroke-width="0.08" points="0,0 1,10 5,10 6,0 3,-2 "/>
+</g>
+</svg>

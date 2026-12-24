@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Chull/Chull.vcxproj" Id="6fd5e418-eacf-4de9-b1e2-ae1f5782809e" />
+  <Project Path="Sphere/Sphere.vcxproj" Id="d18fe299-e184-4cac-9b54-ef435bb17a8f" />
+</Solution>

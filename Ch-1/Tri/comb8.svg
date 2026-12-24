@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="280" viewBox="-1 -11 8 14">
+<rect x="-1" y="-11" width="8" height="14" fill="white"/>
+<g transform="scale(1,-1)" stroke="black" stroke-width="0.05" fill="none">
+<polygon points="6,0 5,10 4,0 3,10 2,0 1,10 0,0 3,-2 "/>
+<!-- Area of polygon = 36 -->
+<!-- Diagonal: (0,2) -->
+<line x1="6" y1="0" x2="4" y2="0" stroke="red"/>
+<!-- Diagonal: (2,4) -->
+<line x1="4" y1="0" x2="2" y2="0" stroke="red"/>
+<!-- Diagonal: (4,6) -->
+<line x1="2" y1="0" x2="0" y2="0" stroke="red"/>
+<!-- Diagonal: (4,7) -->
+<line x1="2" y1="0" x2="3" y2="-2" stroke="red"/>
+<!-- Diagonal: (7,2) -->
+<line x1="3" y1="-2" x2="4" y2="0" stroke="red"/>
+</g>
+</svg>
