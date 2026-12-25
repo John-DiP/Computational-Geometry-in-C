@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="-1.6 -12.6 15.2 14.2">
+<g transform="scale(1,-1)">
+<!-- Vertices: V = 5 -->
+<!-- 3: 12 11 265 -->
+<circle cx="12" cy="11" r="0.13"/>
+<!-- 4: 6 4 52 -->
+<circle cx="6" cy="4" r="0.13"/>
+<!-- 0: 0 0 0 -->
+<circle cx="0" cy="0" r="0.13"/>
+<!-- 1: 10 1 101 -->
+<circle cx="10" cy="1" r="0.13"/>
+<!-- 2: 3 8 73 -->
+<circle cx="3" cy="8" r="0.13"/>
+<!-- Faces on the hull: F = 6; lower faces drawn -->
+<!-- vnums: 0 2 4 -->
+<polygon fill="none" stroke="black" vector-effect="non-scaling-stroke" points="0,0 3,8 6,4"/>
+<!-- vnums: 1 0 4 -->
+<polygon fill="none" stroke="black" vector-effect="non-scaling-stroke" points="10,1 0,0 6,4"/>
+<!-- vnums: 2 3 4 -->
+<polygon fill="none" stroke="black" vector-effect="non-scaling-stroke" points="3,8 12,11 6,4"/>
+<!-- vnums: 3 1 4 -->
+<polygon fill="none" stroke="black" vector-effect="non-scaling-stroke" points="12,11 10,1 6,4"/>
+<!-- Edges: E = 9 -->
+</g>
+</svg>
