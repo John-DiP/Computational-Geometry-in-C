@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Convconv/Convconv.vcxproj" Id="7b1a2b4b-a291-4070-a593-4ef33f9ddf60" />
+  <Project Path="Inhedron/Inhedron.vcxproj" Id="a7be3dd0-2732-4fec-994b-56198a46a18a" />
+  <Project Path="Inpoly/Inpoly.vcxproj" Id="7d7f8e16-6cff-48c9-a9ce-10a7d0854e9e" />
+  <Project Path="Segseg/Segseg.vcxproj" Id="918c39b9-2416-46f4-bf42-dc7fa41518f7" />
+</Solution>

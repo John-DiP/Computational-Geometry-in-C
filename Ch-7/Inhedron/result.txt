@@ -1,0 +1,105 @@
+Polyhedron Vertices:
+  i:   x   y   z
+  0:   0   0   0
+  1:  10   0   0
+  2:  10  10   0
+  3:   0  10   0
+  4:   0   0  10
+  5:  10   0  10
+  6:  10  10  10
+  7:   0  10  10
+n =   8 vertices read
+
+Faces:
+  i   i0  i1  i2
+  0:  0   2   1
+  1:  0   3   2
+  2:  4   5   6
+  3:  4   6   7
+  4:  0   1   5
+  5:  0   5   4
+  6:  1   2   6
+  7:  1   6   5
+  8:  2   3   7
+  9:  2   7   6
+ 10:  3   0   4
+ 11:  3   4   7
+n =  12 faces read
+
+radius = 17.320508
+radius=19
+
+----------->q = 5 5 5
+Ray endpoint: (5,7,-14)
+SegPlaneInt code=1, m=2; p=(5.000000,5.526316,0.000000)
+SegTriCross:  vol0 = 1; vol1 = -1; vol2 = -1
+Face = 0: BoxTest/SegTriInt returns 0
+
+SegPlaneInt code=1, m=2; p=(5.000000,5.526316,0.000000)
+SegTriCross:  vol0 = -1; vol1 = -1; vol2 = -1
+Face = 1: BoxTest/SegTriInt returns f
+
+crossings = 1
+BoxTest = 0!
+Face = 2: BoxTest/SegTriInt returns 0
+
+BoxTest = 0!
+Face = 3: BoxTest/SegTriInt returns 0
+
+BoxTest = 0!
+Face = 4: BoxTest/SegTriInt returns 0
+
+BoxTest = 0!
+Face = 5: BoxTest/SegTriInt returns 0
+
+BoxTest = 0!
+Face = 6: BoxTest/SegTriInt returns 0
+
+BoxTest = 0!
+Face = 7: BoxTest/SegTriInt returns 0
+
+BoxTest = 0!
+Face = 8: BoxTest/SegTriInt returns 0
+
+BoxTest = 0!
+Face = 9: BoxTest/SegTriInt returns 0
+
+BoxTest = 0!
+Face = 10: BoxTest/SegTriInt returns 0
+
+BoxTest = 0!
+Face = 11: BoxTest/SegTriInt returns 0
+
+Crossings = 1
+In = i
+
+----------->q = 20 5 5
+In = o
+
+----------->q = 0 0 0
+Ray endpoint: (4,-4,18)
+SegPlaneInt code=q, m=2; p=(0.000000,0.000000,0.000000)
+area0=0  area1=-1  area2=0
+Face = 0: BoxTest/SegTriInt returns V
+
+In = V
+
+----------->q = 5 0 0
+Ray endpoint: (-12,2,-7)
+SegPlaneInt code=q, m=2; p=(5.000000,0.000000,0.000000)
+area0=-1  area1=-1  area2=0
+Face = 0: BoxTest/SegTriInt returns E
+
+In = E
+
+----------->q = 3 7 0
+Ray endpoint: (22,11,-2)
+SegPlaneInt code=q, m=2; p=(3.000000,7.000000,0.000000)
+area0=1  area1=-1  area2=-1
+Face = 0: BoxTest/SegTriInt returns 0
+
+SegPlaneInt code=q, m=2; p=(3.000000,7.000000,0.000000)
+area0=-1  area1=-1  area2=-1
+Face = 1: BoxTest/SegTriInt returns F
+
+In = F

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="-3 -13 16 16">
+<g transform="scale(1,-1)" fill="none" stroke="black">
+<polygon vector-effect="non-scaling-stroke" points="0,0 10,0 10,10 0,10 "/>
+<polygon vector-effect="non-scaling-stroke" points="5,-2 12,5 5,12 -2,5 "/>
+<path stroke="red" stroke-width="3" vector-effect="non-scaling-stroke" d="
+M 0.00 3.00
+L 0.00 3.00
+L 3.00 0.00
+L 7.00 0.00
+L 10.00 3.00
+L 10.00 7.00
+L 7.00 10.00
+L 3.00 10.00
+L 0.00 7.00
+L 0.00 3.00 Z
+"/>
+</g>
+</svg>
