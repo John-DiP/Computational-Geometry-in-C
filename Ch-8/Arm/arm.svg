@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="-243 -243 486 486">
+<g transform="scale(1,-1)">
+<polyline fill="none" stroke="black" vector-effect="non-scaling-stroke" points="0,0 120.24,120.18 150,80 "/>
+<circle fill="red" cx="150" cy="80" r="3.0375"/>
+<polyline fill="none" stroke="black" vector-effect="non-scaling-stroke" points="0,0 -108.87,130.56 -60,120 "/>
+<circle fill="red" cx="-60" cy="120" r="3.0375"/>
+<polyline fill="none" stroke="black" vector-effect="non-scaling-stroke" points="0,0 99.49,-10.06 10,-90 "/>
+<circle fill="red" cx="10" cy="-90" r="3.0375"/>
+</g>
+</svg>

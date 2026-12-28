@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="-4 -11 15 15">
+<g transform="scale(1,-1)" stroke="black">
+<polygon fill="#ccc" vector-effect="non-scaling-stroke" points="0,0 10,0 10,10 0,10 "/>
+<polygon fill="none" vector-effect="non-scaling-stroke" points="0,0 -3,0 0,-3 "/>
+<path fill="none" stroke="red" stroke-width="2" vector-effect="non-scaling-stroke" d="
+M 10 10
+L 7 10
+L -3 10
+L -3 0
+L 0 -3
+L 10 -3
+L 10 0
+L 10 10
+Z"/>
+</g>
+</svg>
